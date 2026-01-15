@@ -1,0 +1,25 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/Inter-Medium.otf",
+      "sha1": "699375c590a1879bde1b53a7949b2659292ee3b0"
+    },
+    {
+      "path": "src/assets/fonts/Inter-Regular.otf",
+      "sha1": "efd846697930d88ab013b64d4e0f2129cd7e971f"
+    },
+    {
+      "path": "src/assets/fonts/LufgaMedium.ttf",
+      "sha1": "b0bcb8b4847b97b53456e51657592a90ce0fe24c"
+    },
+    {
+      "path": "src/assets/fonts/LufgaRegular.ttf",
+      "sha1": "e800469ea070f9647688d0a8c2c87edc119666c7"
+    },
+    {
+      "path": "src/assets/fonts/LufgaSemiBold.ttf",
+      "sha1": "b690ecdc1d62a1cee53157f316d6de2d0f09b194"
+    }
+  ]
+}
